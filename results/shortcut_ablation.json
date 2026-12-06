@@ -1,0 +1,62 @@
+{
+ "baseline (light)": {
+  "retrained_macro_f1": 0.7308933069056953,
+  "retrained_ci95": [
+   0.6999454344745272,
+   0.7587789966883346
+  ],
+  "per_class_f1": {
+   "EGY": 0.97,
+   "GLF": 0.61,
+   "LAV": 0.602,
+   "NOR": 0.73,
+   "MSA": 0.742
+  },
+  "test_only_removal_macro_f1": 0.7308933069056953
+ },
+ "no punctuation": {
+  "retrained_macro_f1": 0.7263659708450743,
+  "retrained_ci95": [
+   0.6968045847114486,
+   0.7555998390600196
+  ],
+  "per_class_f1": {
+   "EGY": 0.963,
+   "GLF": 0.612,
+   "LAV": 0.592,
+   "NOR": 0.728,
+   "MSA": 0.735
+  },
+  "test_only_removal_macro_f1": 0.7242238028925211
+ },
+ "places masked": {
+  "retrained_macro_f1": 0.7219077800862914,
+  "retrained_ci95": [
+   0.6899023350453222,
+   0.7501300664225857
+  ],
+  "per_class_f1": {
+   "EGY": 0.97,
+   "GLF": 0.587,
+   "LAV": 0.603,
+   "NOR": 0.711,
+   "MSA": 0.739
+  },
+  "test_only_removal_macro_f1": 0.7253250107613878
+ },
+ "no punctuation + places masked": {
+  "retrained_macro_f1": 0.7230792590490334,
+  "retrained_ci95": [
+   0.6921601277808188,
+   0.7510716411360528
+  ],
+  "per_class_f1": {
+   "EGY": 0.966,
+   "GLF": 0.591,
+   "LAV": 0.608,
+   "NOR": 0.715,
+   "MSA": 0.735
+  },
+  "test_only_removal_macro_f1": 0.7187040493738306
+ }
+}

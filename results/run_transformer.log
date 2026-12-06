@@ -1,0 +1,40 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 40547.32it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: CAMeL-Lab/bert-base-arabic-camelbert-da
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.decoder.weight             | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.decoder.bias               | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+ep0 step 50/980 loss 1.536 45s
+ep0 step 100/980 loss 0.921 90s
+ep0 step 150/980 loss 0.830 136s
+ep0 step 200/980 loss 0.517 182s
+ep0 step 250/980 loss 0.714 227s
+ep0 step 300/980 loss 0.763 272s
+ep0 step 350/980 loss 0.612 316s
+ep0 step 400/980 loss 0.479 361s
+ep0 step 450/980 loss 0.747 406s
+epoch 0 dev macro-F1 0.6965
+ep1 step 500/980 loss 0.361 473s
+ep1 step 550/980 loss 0.623 517s
+ep1 step 600/980 loss 0.449 563s
+ep1 step 650/980 loss 1.018 607s
+ep1 step 700/980 loss 0.804 652s
+ep1 step 750/980 loss 0.484 696s
+ep1 step 800/980 loss 0.520 741s
+ep1 step 850/980 loss 0.447 786s
+ep1 step 900/980 loss 0.546 830s
+ep1 step 950/980 loss 0.885 875s
+epoch 1 dev macro-F1 0.7227
+test 0.6930318568237055 (0.6617092572191065, 0.7209824067094875)
+external_arsarcasm 0.34580500506408657 (0.3328999260184222, 0.3580427509564694)

@@ -1,0 +1,14 @@
+{
+ "none": {
+  "test_macro_f1": 0.7289393658351635,
+  "external_macro_f1": 0.1686252872393017
+ },
+ "light": {
+  "test_macro_f1": 0.7308933069056953,
+  "external_macro_f1": 0.20259202941495652
+ },
+ "heavy": {
+  "test_macro_f1": 0.7216959053561061,
+  "external_macro_f1": 0.23021422448699758
+ }
+}

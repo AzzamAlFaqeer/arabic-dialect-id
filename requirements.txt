@@ -1,0 +1,9 @@
+scikit-learn>=1.3
+pandas
+numpy
+matplotlib
+joblib
+huggingface_hub
+pyarrow
+pytest
+# optional: torch, transformers (scripts/run_transformer.py); gradio (app.py)
